@@ -1,0 +1,39 @@
+{
+    "BINARY": {
+        "exe": "Windows Executable Binary (.exe)"
+    },
+    "IMAGE": {
+        "jpg": "Placeholder for jpg (.jpg)",
+        "png": "Portable Network Graphic (.png)",
+        "bmp256": "256 color bitmap (.bmp)",
+        "bmp16": "16 color bitmap (.bmp)",
+        "bmpmono": "Monochrome bitmap (.bmp)",
+        "16bitbmp": "16 bit bitmap (.bmp)"
+    },
+    "AUDIO":{
+        "mp3":"Placeholder for mp3 (.mp3)",
+        "ogg":"Placeholder for ogg (.ogg)"
+    },
+    "VIDEO":{
+        "mp4":"Placeholder for mp4 (.mp4)",
+        "mkv":"Placeholder for mkv (.mkv)",
+        "avi":"Placeholder for avi (.avi)"
+    },
+    "SCRIPT":{
+        "bat":"Windows Batch File (.bat)",
+        "cmd":"Windows Command Script (.cmd)",
+        "py":"Python Source File (.py)",
+        "vbs":"Visual Basic Script (.vbs)",
+        "html":"Hyper Text Markup Language file (.html)"
+    },
+    "MS365":{
+        "docx":"MS word document (.docx)",
+        "pptx":"MS powerpoint slideshow (.pptx)",
+        "xlsx":"MS Excel sheet (.xlsx)"
+    },
+    "COMPRESSED":{
+        "zip":"ZIP archive (.zip) (however alot of files are just ZIPs but with different extensions run cabinent.compressed.main() to attempt a check)",
+        "rarv5":"Roshal ARchive compressed archive v5.00 onwards (.rar)",
+        "rar":"Roshal ARchive compressed archive v1.50-5.00 (.rar)"
+    }
+}
